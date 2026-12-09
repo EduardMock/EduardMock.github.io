@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="900" height="330" fill="#fff"/>
+<text x="140" y="30" text-anchor="middle" font-size="17" font-weight="600">Atom graph</text><text x="140" y="52" text-anchor="middle" font-size="13" fill="#666">what a plain GNN sees</text>
+<line x1="140" y1="180" x2="140" y2="100" stroke="#222" stroke-width="2.5"/>
+<line x1="140" y1="180" x2="220" y2="180" stroke="#222" stroke-width="2.5"/>
+<line x1="140" y1="180" x2="140" y2="260" stroke="#222" stroke-width="2.5"/>
+<line x1="140" y1="180" x2="60" y2="180" stroke="#222" stroke-width="2.5"/>
+<circle cx="140" cy="100" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="140" y="105" text-anchor="middle" font-size="13">L1</text>
+<circle cx="220" cy="180" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="220" y="185" text-anchor="middle" font-size="13">L2</text>
+<circle cx="140" cy="260" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="140" y="265" text-anchor="middle" font-size="13">L3</text>
+<circle cx="60" cy="180" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="60" y="185" text-anchor="middle" font-size="13">L4</text>
+<circle cx="140" cy="180" r="21" fill="#222"/><text x="140" y="185" text-anchor="middle" font-size="14" fill="#fff" font-weight="600">M</text>
+<text x="450" y="30" text-anchor="middle" font-size="17" font-weight="600">Line graph + angles</text><text x="450" y="52" text-anchor="middle" font-size="13" fill="#666">nodes are M–L bonds</text>
+<line x1="450" y1="180" x2="450" y2="100" stroke="#ccc" stroke-width="2"/>
+<line x1="450" y1="180" x2="530" y2="180" stroke="#ccc" stroke-width="2"/>
+<line x1="450" y1="180" x2="450" y2="260" stroke="#ccc" stroke-width="2"/>
+<line x1="450" y1="180" x2="370" y2="180" stroke="#ccc" stroke-width="2"/>
+<g opacity=".35"><circle cx="450" cy="100" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="450" y="105" text-anchor="middle" font-size="13">L1</text><circle cx="530" cy="180" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="530" y="185" text-anchor="middle" font-size="13">L2</text><circle cx="450" cy="260" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="450" y="265" text-anchor="middle" font-size="13">L3</text><circle cx="370" cy="180" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="370" y="185" text-anchor="middle" font-size="13">L4</text><circle cx="450" cy="180" r="21" fill="#222"/><text x="450" y="185" text-anchor="middle" font-size="14" fill="#fff" font-weight="600">M</text></g>
+<line x1="450.0" y1="140.0" x2="490.0" y2="180.0" stroke="#17706f" stroke-width="2.5"/>
+<line x1="450.0" y1="140.0" x2="450.0" y2="220.0" stroke="#e8920c" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="450.0" y1="140.0" x2="410.0" y2="180.0" stroke="#17706f" stroke-width="2.5"/>
+<line x1="490.0" y1="180.0" x2="450.0" y2="220.0" stroke="#17706f" stroke-width="2.5"/>
+<line x1="490.0" y1="180.0" x2="410.0" y2="180.0" stroke="#e8920c" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="450.0" y1="220.0" x2="410.0" y2="180.0" stroke="#17706f" stroke-width="2.5"/>
+<rect x="441.0" y="131.0" width="18" height="18" rx="4" fill="#17706f"/>
+<rect x="481.0" y="171.0" width="18" height="18" rx="4" fill="#17706f"/>
+<rect x="441.0" y="211.0" width="18" height="18" rx="4" fill="#17706f"/>
+<rect x="401.0" y="171.0" width="18" height="18" rx="4" fill="#17706f"/>
+<text x="450" y="292" text-anchor="middle" font-size="13" fill="#17706f">cis edge: cos 90° = 0</text><text x="450" y="311" text-anchor="middle" font-size="13" fill="#e8920c">trans edge: cos 180° = −1</text>
+<text x="760" y="30" text-anchor="middle" font-size="17" font-weight="600">Atom graph + hyperedges</text><text x="760" y="52" text-anchor="middle" font-size="13" fill="#666">T-REX trans pairs</text>
+<rect x="736" y="74" width="48" height="212" rx="24" fill="#e8920c" fill-opacity=".22" stroke="#e8920c" stroke-width="2"/>
+<rect x="654" y="156" width="212" height="48" rx="24" fill="#e8920c" fill-opacity=".22" stroke="#e8920c" stroke-width="2"/>
+<line x1="760" y1="180" x2="760" y2="100" stroke="#222" stroke-width="2.5"/>
+<line x1="760" y1="180" x2="840" y2="180" stroke="#222" stroke-width="2.5"/>
+<line x1="760" y1="180" x2="760" y2="260" stroke="#222" stroke-width="2.5"/>
+<line x1="760" y1="180" x2="680" y2="180" stroke="#222" stroke-width="2.5"/>
+<circle cx="760" cy="100" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="760" y="105" text-anchor="middle" font-size="13">L1</text>
+<circle cx="840" cy="180" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="840" y="185" text-anchor="middle" font-size="13">L2</text>
+<circle cx="760" cy="260" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="760" y="265" text-anchor="middle" font-size="13">L3</text>
+<circle cx="680" cy="180" r="17" fill="#fff" stroke="#222" stroke-width="2"/><text x="680" y="185" text-anchor="middle" font-size="13">L4</text>
+<circle cx="760" cy="180" r="21" fill="#222"/><text x="760" y="185" text-anchor="middle" font-size="14" fill="#fff" font-weight="600">M</text>
+<text x="760" y="300" text-anchor="middle" font-size="13" fill="#e8920c">one 3-body hyperedge per trans pair L–M–L</text>
+</svg>

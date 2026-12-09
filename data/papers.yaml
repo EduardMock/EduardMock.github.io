@@ -1,5 +1,5 @@
 # Research section on the home page, newest first.
-# status: thesis | published | preprint | in preparation | talk | poster
+# status: project | thesis | published | preprint | in preparation | talk | poster
 # figure: image under static/ (e.g. /img/research/thesis.jpg), page: longer page on this site
 # Example entry:
 # - title: "Title"
@@ -13,6 +13,14 @@
 #   pdf: ""
 #   code: ""
 #   slides: ""
+- title: "Can a graph neural network tell cis from trans?"
+  authors: "**E. Mock**"
+  venue: "Project in graph representation learning"
+  year: 2026
+  status: project
+  figure: /research/trex-gnn/card.png
+  page: /research/trex-gnn/
+  code: "https://github.com/EduardMock/grl-trex-gnn"
 - title: "Predicting NMR relaxation of phosphonium ionic liquids from first principles"
   authors: "**E. Mock**"
   venue: "Master's thesis, Physical and Theoretical Chemistry, University of Rostock"
