@@ -25,7 +25,7 @@
   <ol class="research">
     {{ range . }}
     <li>
-      {{ with .figure }}<a class="research-fig" href="{{ $.page | default . }}"><img src="{{ . | relURL }}" alt="" loading="lazy"></a>{{ end }}
+      {{ $e := . }}{{ with .figure }}<a class="research-fig" href="{{ ($e.page | default .) | relURL }}"><img src="{{ . | relURL }}" alt="" loading="lazy"></a>{{ end }}
       <div>
         <p class="kind">{{ .status | default "paper" }} · {{ .year }}</p>
         <h3>{{ if .page }}<a href="{{ .page | relURL }}">{{ .title }}</a>{{ else if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>

@@ -13,4 +13,10 @@
 #   pdf: ""
 #   code: ""
 #   slides: ""
-[]
+- title: "Predicting NMR relaxation of phosphonium ionic liquids from first principles"
+  authors: "**E. Mock**"
+  venue: "Master's thesis, Physical and Theoretical Chemistry, University of Rostock"
+  year: 2023
+  status: thesis
+  figure: /research/master-thesis/coupling-field.jpg
+  page: /research/master-thesis/
