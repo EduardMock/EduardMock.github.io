@@ -1,7 +1,7 @@
 {{ define "banner" }}
 {{ $img := resources.Get "img/banner.jpg" }}
 <section class="banner">
-  {{ with $img }}{{ $b := . }}{{ if gt .Width 2400 }}{{ $b = .Resize "2400x" }}{{ end }}{{ $m := .Resize "1000x" }}{{ $b = $b | fingerprint }}
+  {{ with $img }}{{ $b := . }}{{ if gt .Width 2400 }}{{ $b = .Resize "2400x" }}{{ end }}{{ $m := .Resize "1000x" }}{{ $b = $b | fingerprint }}{{ $m = $m | fingerprint }}
   <img class="banner-img" src="{{ $b.RelPermalink }}" srcset="{{ $m.RelPermalink }} 1000w, {{ $b.RelPermalink }} 2400w" sizes="100vw" alt="">
   {{ end }}
   <div class="banner-shade"></div>
