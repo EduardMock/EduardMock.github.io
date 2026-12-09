@@ -1,0 +1,16 @@
+# Research section on the home page, newest first.
+# status: thesis | published | preprint | in preparation | talk | poster
+# figure: image under static/ (e.g. /img/research/thesis.jpg), page: longer page on this site
+# Example entry:
+# - title: "Title"
+#   authors: "**E. Mock**, A. Coauthor"
+#   venue: "J. Chem. Inf. Model."
+#   year: 2026
+#   status: published
+#   figure: /img/research/example.jpg
+#   page: /research/example/
+#   doi: "10.xxxx/xxxx"
+#   pdf: ""
+#   code: ""
+#   slides: ""
+[]

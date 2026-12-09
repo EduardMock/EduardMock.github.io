@@ -1,0 +1,14 @@
+{{ $p := dict "linkedin" (dict "n" "LinkedIn" "i" "fa-brands fa-linkedin") "instagram" (dict "n" "Instagram" "i" "fa-brands fa-instagram") "x" (dict "n" "X" "i" "fa-brands fa-x-twitter") "site" (dict "n" "Article" "i" "fa-solid fa-pen-nib") }}
+{{ $plat := .platform | default "site" }}{{ $pl := index $p $plat }}
+{{ $cats := dict "event" "Event" "research" "Research" "photo" "Photo" "cycling" "Cycling" "other" "" }}
+<li class="card" data-cat="{{ .category | default "other" }}">
+  <a href="{{ .url }}" {{ if ne $plat "site" }}target="_blank" rel="noopener"{{ end }}>
+    {{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+    <div class="card-body">
+      <p class="card-meta"><i class="{{ $pl.i }}" aria-hidden="true"></i> {{ $pl.n }}{{ with index $cats (.category | default "other") }} · {{ . }}{{ end }}<time datetime="{{ time.Format "2006-01-02" .date }}">{{ time.Format "Jan 2006" .date }}</time></p>
+      {{ with .title }}<h3>{{ . }}</h3>{{ end }}
+      {{ with .text }}<p class="card-text">{{ . }}</p>{{ end }}
+      <span class="card-cta">{{ if eq $plat "site" }}Read{{ else }}View on {{ $pl.n }}{{ end }} ↗</span>
+    </div>
+  </a>
+</li>

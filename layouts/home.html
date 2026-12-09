@@ -1,0 +1,74 @@
+{{ define "banner" }}
+{{ $img := resources.Get "img/banner.jpg" }}
+<section class="banner">
+  {{ with $img }}{{ $b := . }}{{ if gt .Width 2400 }}{{ $b = .Resize "2400x" }}{{ end }}{{ $m := .Resize "1000x" }}
+  <img class="banner-img" src="{{ $b.RelPermalink }}" srcset="{{ $m.RelPermalink }} 1000w, {{ $b.RelPermalink }} 2400w" sizes="100vw" alt="">
+  {{ end }}
+  <div class="banner-shade"></div>
+  <div class="wrap banner-text">
+    <h1>Eduard Mock</h1>
+    <p>PhD candidate · TU Wien · Computational chemistry &amp; machine learning</p>
+    {{ partial "social.html" . }}
+  </div>
+</section>
+{{ end }}
+
+{{ define "main" }}
+<section id="about" class="block">
+  <h2>About</h2>
+  <div class="prose">{{ .Content }}</div>
+</section>
+
+<section id="research" class="block">
+  <h2>Research</h2>
+  {{ with hugo.Data.papers }}
+  <ol class="research">
+    {{ range . }}
+    <li>
+      {{ with .figure }}<a class="research-fig" href="{{ $.page | default . }}"><img src="{{ . | relURL }}" alt="" loading="lazy"></a>{{ end }}
+      <div>
+        <p class="kind">{{ .status | default "paper" }} · {{ .year }}</p>
+        <h3>{{ if .page }}<a href="{{ .page | relURL }}">{{ .title }}</a>{{ else if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+        {{ with .authors }}<p class="muted">{{ . | markdownify }}</p>{{ end }}
+        {{ with .venue }}<p class="venue">{{ . }}</p>{{ end }}
+        <p class="links">{{ with .page }}<a href="{{ . | relURL }}">Overview</a>{{ end }}{{ with .doi }}<a href="https://doi.org/{{ . }}">Paper</a>{{ end }}{{ with .pdf }}<a href="{{ . }}">PDF</a>{{ end }}{{ with .slides }}<a href="{{ . }}">Slides</a>{{ end }}{{ with .code }}<a href="{{ . }}">Code</a>{{ end }}</p>
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+  {{ else }}<p class="muted">Thesis and papers coming soon.</p>{{ end }}
+</section>
+
+<section id="shared" class="block">
+  {{ $posts := slice }}
+  {{ range hugo.Data.posts }}{{ $posts = $posts | append (merge . (dict "date" (time.AsTime .date))) }}{{ end }}
+  {{ range where site.RegularPages "Section" "blog" }}
+    {{ $posts = $posts | append (dict "date" .Date "platform" "site" "url" .RelPermalink "category" (.Params.category | default "other") "title" .Title "text" .Params.summary) }}
+  {{ end }}
+  {{ $posts = sort $posts "date" "desc" }}
+  {{ $labels := dict "event" "Events" "research" "Research" "photo" "Photos" "cycling" "Cycling" "other" "Other" }}
+  <div class="block-head">
+    <h2>Shared</h2>
+    {{ if $posts }}
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      {{ range slice "event" "research" "photo" "cycling" "other" }}{{ if where $posts "category" . }}<button type="button" data-f="{{ . }}" aria-pressed="false">{{ index $labels . }}</button>{{ end }}{{ end }}
+    </div>
+    {{ end }}
+  </div>
+  {{ if $posts }}<ul class="cards">{{ range $posts }}{{ partial "post-card.html" . }}{{ end }}</ul>
+  {{ else }}<p class="muted">Posts from LinkedIn, Instagram and X will appear here.</p>{{ end }}
+</section>
+
+<section id="contact" class="block">
+  <h2>Contact</h2>
+  <p class="prose">The easiest way to reach me is a message on LinkedIn. You can also find me here:</p>
+  {{ partial "social.html" . }}
+</section>
+
+<script>
+(()=>{const b=[...document.querySelectorAll('.filters button')],it=[...document.querySelectorAll('#shared .card')];
+b.forEach(x=>x.addEventListener('click',()=>{const f=x.dataset.f;b.forEach(y=>y.setAttribute('aria-pressed',y===x));
+it.forEach(i=>{i.hidden=!(f==='all'||i.dataset.cat===f)});}));})();
+</script>
+{{ end }}

@@ -1,0 +1,11 @@
+# "Shared" on the home page: your posts on LinkedIn, Instagram, X (or an article on this site).
+# Newest first is not required; the page sorts by date.
+#
+# - date: 2026-12-01
+#   platform: linkedin          # linkedin | instagram | x | site
+#   url: https://www.linkedin.com/posts/...
+#   category: event             # event | research | photo | cycling | other
+#   title: "Summer school on ..."   # optional
+#   text: "One or two sentences from the post."
+#   image: /img/posts/2026-12-01.jpg   # optional, file under static/img/posts/
+[]

@@ -1,0 +1,61 @@
+baseURL = "https://eduardmock.github.io/"
+locale = "en"
+title = "Eduard Mock"
+enableRobotsTXT = true
+
+[params]
+  description = "PhD candidate at TU Wien, working at the interface of computational chemistry and machine learning."
+  # Banner photo: assets/img/banner.jpg (landscape, about 2000-2400 px wide, metadata stripped).
+  bannerCredit = ""
+
+# Account icons (header and contact). Order = display order. Icons: Font Awesome names.
+[[params.social]]
+  name = "GitHub"
+  url = "https://github.com/EduardMock"
+  icon = "fa-brands fa-github"
+# [[params.social]]
+#   name = "LinkedIn"
+#   url = ""
+#   icon = "fa-brands fa-linkedin"
+# [[params.social]]
+#   name = "Google Scholar"
+#   url = ""
+#   icon = "fa-brands fa-google-scholar"
+# [[params.social]]
+#   name = "ORCID"
+#   url = ""
+#   icon = "fa-brands fa-orcid"
+[[params.social]]
+  name = "Instagram"
+  url = "https://www.instagram.com/eduardmock/"
+  icon = "fa-brands fa-instagram"
+# [[params.social]]
+#   name = "X"
+#   url = ""
+#   icon = "fa-brands fa-x-twitter"
+[[params.social]]
+  name = "Strava"
+  url = "https://www.strava.com/athletes/102899184"
+  icon = "fa-brands fa-strava"
+
+[taxonomies]
+  tag = "tags"
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [["$$", "$$"]]
+    inline = [["$", "$"]]
+[markup.highlight]
+  noClasses = false
+
+[imaging]
+  resampleFilter = "Lanczos"
+  [imaging.jpeg]
+    quality = 82
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]

@@ -1,0 +1,3 @@
+<ul class="social">
+  {{ range site.Params.social }}<li><a href="{{ .url }}" aria-label="{{ .name }}" title="{{ .name }}" target="_blank" rel="noopener"><i class="{{ .icon }}" aria-hidden="true"></i></a></li>{{ end }}
+</ul>
