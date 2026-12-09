@@ -8,4 +8,19 @@
 #   title: "Summer school on ..."   # optional
 #   text: "One or two sentences from the post."
 #   image: /img/posts/2026-12-01.jpg   # optional, file under static/img/posts/
-[]
+- date: 2026-12-01
+  platform: linkedin
+  url: https://www.linkedin.com/posts/eduard-mock-595408228_eulist-codexcommunitybuild-tuwien-activity-7533470442401972224-BdnY
+  category: event
+  title: "Mentoring at the EULiST Codex Community Build Event"
+  text: "More than 200 people spent a Saturday at TU Wien building with AI. I mentored in the open technical track, helping people get unstuck, tune their harnesses and talk through their projects. Photo: Kateryna Smolska."
+  image: /img/posts/2026-12-01-codex.jpg
+
+- date: 2026-03-28
+  platform: linkedin
+  url: https://www.linkedin.com/posts/eduard-mock-595408228_vision-activity-7443685605915439104-Eqni
+  category: research
+  title: "Joining the Doctoral College on Computational Sustainability"
+  text: "I joined the Doctoral College at TU Wien and the group of Prof. Maren Podewitz. My project develops computational strategies for designing Ni catalysts that convert CO2 into 2-pyrone derivatives."
+  image: /img/posts/2026-03-28-doctoral-college.jpg
+
