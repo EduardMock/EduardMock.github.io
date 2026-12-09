@@ -27,7 +27,7 @@ enableRobotsTXT = true
 #   icon = "fa-brands fa-orcid"
 [[params.social]]
   name = "Instagram"
-  url = "https://www.instagram.com/eduardmock/"
+  url = "https://www.instagram.com/eduard.mock/"
   icon = "fa-brands fa-instagram"
 # [[params.social]]
 #   name = "X"
